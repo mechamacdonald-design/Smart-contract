@@ -29,7 +29,7 @@ use anchor_spl::token::{
     CloseAccount, SetAuthority, SyncNative, Token, TokenAccount, Transfer as SplTransfer,
 };
 
-declare_id!("5LwkPaq754fX9MtxFoMe3xiVtpPMtZRfyHSqXhwSodoS");
+declare_id!("HnQehM3va6ebjeazWeJM6JAXV1dMRzxEaAoDMcAaAvdQ");
 
 // ---- SECURITY: only this wallet may run init_config ----
 const INIT_AUTHORITY: Pubkey = pubkey!("Dmo3PTbgAQfYvegqBUA89av4SkF8LDYpvnxtXpQLxFNq");
