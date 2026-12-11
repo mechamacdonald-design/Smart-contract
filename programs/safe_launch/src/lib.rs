@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LicenseRef-SPARTA-Proprietary
+// SPDX-FileCopyrightText: 2026 Cazaur Sparta
+// See the repository LICENSE for terms. Third-party components retain their own licenses.
+
 // =====================================================================================
 // SAFE LAUNCH (SPARTA) - lib.rs (HARDENED MEV & ANTI-BUNDLE ENGINE) - FIXED
 //
